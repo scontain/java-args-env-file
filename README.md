@@ -1,6 +1,6 @@
 # Java Tutorial
 
-This is a simple tutorial on how to convert a very basic cloud-native application into a confidential cloud-native application. This example runs on different CPUs:
+This is a tutorial on how to convert a very basic Java-based, cloud-native application into a confidential cloud-native application. This example runs on different CPUs:
 
  - Intel SGX, 
  - Intel TDX, and
